@@ -1,0 +1,6 @@
+names:
+  0: number_plate
+path: C:\Users\Rohit\Desktop\scaler
+test: images/test
+train: images/train
+val: images/val
